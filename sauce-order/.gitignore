@@ -1,0 +1,8 @@
+node_modules
+dist
+.env
+.env.local
+dev-dist
+private/
+__pycache__/
+*.tsbuildinfo
